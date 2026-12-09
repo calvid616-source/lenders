@@ -52,31 +52,20 @@ export function WhyChooseSection() {
                 <rect x="8" y="5" width="11" height="10" rx="2" opacity="0.75" />
               </svg>
               <span>
-                SEAMLESS FUNDING FOR BUSINESS GROWTH WITH TOP BANKING
-                CONSULTANTS IN UAE
+                PERSONALIZED FINANCING GUIDANCE AND RELIABLE CONNECTIONS
               </span>
             </div>
 
             <h2 className="mt-3 text-[28px] sm:text-[36px] lg:text-[40px] font-bold text-[#141b24] leading-[1.2] tracking-[-0.015em]">
-              Why Choose Lenders Global Consulting Services As
-              <br />
-              Your Banking Consultants
-              <br />
-              In UAE?
+              Why Choose Us
             </h2>
 
             <div className="mt-6 space-y-4 text-[14.5px] sm:text-[15px] leading-[1.75] text-[#5b6573]">
               <p>
-                We are providing number of financial services like banking
-                consultants, business loans, property finanace, pos loans, sme
-                banking services and mortage broker service.
+                At our company, we understand that every individual and business has unique financial needs. We are committed to providing personalized assistance and helping our clients explore financing solutions that align with their circumstances.
               </p>
               <p>
-                With years of experience in the banking industry, we have a
-                proven track record of helping businesses like yours achieve
-                their financial objectives. Our satisfied clients speak for
-                themselves, showcasing our dedication to excellence and customer
-                satisfaction.
+                We believe that trust, professionalism, and transparency are the foundations of lasting financial relationships. Our commitment is to help our clients navigate financing opportunities with confidence and clarity.
               </p>
             </div>
 

@@ -11,37 +11,14 @@ import { ScrollToTopButton } from "@/components/ScrollToTopButton";
 export const metadata: Metadata = {
   title: "About Us | Lenders Global Consulting Services Inc",
   description:
-    "Learn about Lenders Global Consulting Services Inc, our 15+ years of UAE banking expertise, our mission, vision, values, and business account opening solutions.",
+    "Learn about our financial consulting and brokerage services, mission, vision, and commitment to helping clients access suitable financing.",
 };
-
-const BENEFITS = [
-  {
-    title: "Professionalism and Credibility",
-    text: "A dedicated business account separates personal and business finances, enhancing your company's credibility.",
-  },
-  {
-    title: "Efficient Financial Management",
-    text: "Facilitates smooth financial operations, including receiving payments, managing expenses, and tracking cash flow.",
-  },
-  {
-    title: "Access to Banking Services",
-    text: "Enables access to various banking services such as loans, credit facilities, and digital banking tools.",
-  },
-  {
-    title: "Regulatory Compliance",
-    text: "Helps ensure compliance with UAE's business regulations and financial reporting requirements.",
-  },
-  {
-    title: "Tax Benefits",
-    text: "Provides a structured approach to managing funds and leveraging tax benefits offered in the UAE.",
-  },
-];
 
 const PILLARS = [
   {
     title: "Our Mission",
     description:
-      "Our mission at Lenders Global Consulting Services Inc is to provide unique and easily accessible financial solutions that promote the expansion and prosperity of businesses. Our mission is to help companies of all sizes reach their full potential by providing specialized financial products, professional assistance, and consistent assistance.",
+      "Our mission is to simplify access to financing by connecting individuals and businesses with suitable lenders and investors. We strive to provide reliable financial guidance, flexible financing opportunities, and professional support that helps our clients achieve their financial goals.",
     icon: (
       <svg
         viewBox="0 0 36 36"
@@ -64,7 +41,7 @@ const PILLARS = [
   {
     title: "Our Vision",
     description:
-      "Our vision is to be the world's top financial partner for business. We aim to establish an environment that promotes business growth, innovation, and success. We want to change the financial services industry by utilizing modern technology and extensive industry knowledge to make sure that every company has the means to thrive.",
+      "Our vision is to become a trusted and recognized financial brokerage and consultancy firm, known for connecting clients with credible financing partners and creating opportunities for financial growth, business development, and long-term success.",
     icon: (
       <svg
         viewBox="0 0 36 36"
@@ -84,9 +61,9 @@ const PILLARS = [
     ),
   },
   {
-    title: "Our value",
+    title: "Our Values",
     description:
-      "We uphold the highest standards of integrity in all our actions. Trust and transparency are the cornerstones of our relationships with clients, partners, and employees. We believe in honest communication and ethical practices that build long-term trust and credibility.",
+      "We believe trust, professionalism, and transparency are the foundations of lasting financial relationships.",
     icon: (
       <svg
         viewBox="0 0 36 36"
@@ -115,7 +92,7 @@ export default function AboutPage() {
       <main className="flex-1">
         <PageBanner title="About Us" currentPage="About Us" />
 
-        {/* One Stop Solution & Benefits Section */}
+        {/* About Us */}
         <section className="relative bg-[#f8fafc] py-16 md:py-24 overflow-hidden">
           {/* Subtle Dotted World-Map Pattern Overlay */}
           <div
@@ -143,58 +120,35 @@ export default function AboutPage() {
                     <rect x="8" y="5" width="11" height="10" rx="2" opacity="0.75" />
                   </svg>
                   <span>
-                    Lenders Global FINANCING- YOUR BUSINESS ACCOUNT OPENING PARTNER IN UAE
+                    FINANCIAL CONSULTING AND BROKERAGE SERVICES
                   </span>
                 </div>
 
                 <h2 className="mt-3 text-[28px] sm:text-[36px] lg:text-[40px] font-bold text-[#141b24] leading-[1.2] tracking-[-0.015em]">
-                  One Stop Solution For
-                  <br />
-                  Business Account Opening
-                  <br />
-                  In UAE
+                  About Us
                 </h2>
 
                 <div className="mt-5 space-y-4 text-[14.5px] sm:text-[15px] leading-[1.75] text-[#5b6573]">
                   <p>
-                    Opening a business account in the UAE is a crucial step for
-                    any company, whether you&apos;re a startup or an established
-                    enterprise. It provides a foundation for managing your
-                    finances, conducting transactions, and accessing banking
-                    services tailored to business needs. A business account not
-                    only facilitates smooth financial operations but also
-                    enhances your company&apos;s credibility and professionalism.
+                    We are a financial consulting and brokerage company dedicated to helping businesses and individuals connect with reputable loan providers, financial institutions, and potential investors.
                   </p>
 
                   <p>
-                    The company was officially formed in December 2021. However,
-                    the promoter and owner of the company is an Ex-banker in
-                    Dubai, UAE and have banking experience of more than 15
-                    years. Therefore, our 100% success rates come from this
-                    experience and our dedication to provide best services to
-                    each of our clients.
+                    Our goal is to facilitate access to flexible financing solutions with competitive interest rates, favorable repayment terms, and extended payment plans tailored to our clients&apos; financial needs.
+                  </p>
+
+                  <p>
+                    Whether you are an individual seeking financial assistance or a company looking to secure funding for growth and expansion, we are committed to guiding you through the financing process and connecting you with suitable lending and investment opportunities.
+                  </p>
+
+                  <p>
+                    We believe in building lasting relationships through professionalism, transparency, trust, and personalized financial support.
+                  </p>
+
+                  <p>
+                    Our mission is to make access to financing easier, more flexible, and more accessible for individuals and businesses.
                   </p>
                 </div>
-
-                <h3 className="mt-10 text-[24px] sm:text-[28px] lg:text-[32px] font-bold text-[#141b24] leading-[1.25] tracking-[-0.01em]">
-                  Importance and Benefits of Opening a Business Account in UAE
-                </h3>
-
-                <p className="mt-4 text-[14.5px] sm:text-[15px] text-[#5b6573]">
-                  Opening a business account in the UAE offers several
-                  advantages:
-                </p>
-
-                <ol className="mt-4 space-y-2.5 text-[14.5px] sm:text-[15px] leading-[1.7] text-[#5b6573] list-decimal pl-5">
-                  {BENEFITS.map((benefit) => (
-                    <li key={benefit.title}>
-                      <strong className="font-bold text-[#334155]">
-                        {benefit.title}:
-                      </strong>{" "}
-                      {benefit.text}
-                    </li>
-                  ))}
-                </ol>
               </div>
 
               {/* Right Office Consultation Photo */}
@@ -252,49 +206,41 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Why Choose Us - Experience and Expertise */}
+        {/* Why Choose Us */}
         <section className="bg-white py-12 md:py-20">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Copy */}
               <div className="lg:col-span-6">
                 <p className="text-[12px] sm:text-[13px] font-semibold uppercase tracking-[0.04em] text-[#21b2bb]">
-                  BUSINESS ACCOUNT OPENING IN UAE
+                  PERSONALIZED FINANCIAL ASSISTANCE
                 </p>
                 <h2 className="mt-2 text-[28px] sm:text-[36px] lg:text-[40px] font-bold text-[#141b24] leading-[1.2] tracking-[-0.015em]">
                   Why Choose Us
                 </h2>
-                <h3 className="mt-4 text-[18px] sm:text-[20px] font-bold text-[#4b5563]">
-                  Experience and Expertise
-                </h3>
 
                 <div className="mt-5 space-y-6 text-[14.5px] sm:text-[15px] leading-[1.75] text-[#5b6573]">
-                  <div className="pt-4 border-t border-slate-100">
+                  <div>
                     <h4 className="font-bold text-[#4b5563] mb-1.5">
-                      Extensive Knowledge of the UAE Market:
+                      What Sets Us Apart
                     </h4>
                     <p>
-                      We provide a deep understanding of the local market
-                      motion, banking rules, and company requirements, having
-                      worked in the financial industry of the United Arab
-                      Emirates for many years. Our proficiency enables us to
-                      offer accurate and relevant guidance customized to your
-                      requirements.
+                      At our company, we understand that every individual and business has unique financial needs. We are committed to providing personalized assistance and helping our clients explore financing solutions that align with their circumstances.
                     </p>
                   </div>
 
-                  <div>
-                    <h4 className="font-bold text-[#4b5563] mb-1.5">
-                      Proven Track Record:
-                    </h4>
-                    <p>
-                      Our success stories speak for themselves. We have assisted
-                      numerous businesses in opening accounts seamlessly,
-                      ensuring they meet all legal and regulatory requirements.
-                      Our clients&apos; satisfaction and continued trust are a
-                      testament to our reliability and effectiveness.
-                    </p>
-                  </div>
+                  <ul className="space-y-2.5 list-disc pl-5">
+                    <li><strong>Client-Focused Approach:</strong> We prioritize our clients&apos; financial needs and objectives.</li>
+                    <li><strong>Professional Guidance:</strong> We provide support throughout the financing enquiry and application process.</li>
+                    <li><strong>Flexible Financing Options:</strong> We help clients explore competitive rates and suitable repayment plans.</li>
+                    <li><strong>Reliable Connections:</strong> We aim to connect clients with reputable lenders and potential investors.</li>
+                    <li><strong>Transparency:</strong> We promote clear communication regarding financing terms, requirements, fees, and repayment obligations.</li>
+                    <li><strong>Commitment to Results:</strong> We work diligently to identify suitable financing opportunities, while recognizing that final approval rests with the lender or investor.</li>
+                  </ul>
+
+                  <p>
+                    We believe that trust, professionalism, and transparency are the foundations of lasting financial relationships. Our commitment is to help our clients navigate financing opportunities with confidence and clarity.
+                  </p>
                 </div>
               </div>
 
@@ -330,21 +276,21 @@ export default function AboutPage() {
                 <div className="bg-[#f4f7fc] rounded-[4px] py-10 px-6 text-center flex flex-col items-center justify-center">
                   <Image src="/images/reference/22-1.png" alt="" width={38} height={38} />
                   <h4 className="mt-5 text-[16.5px] font-bold text-[#141b24]">
-                    Personalized Approach
+                    Client-Focused Approach
                   </h4>
                 </div>
 
                 <div className="bg-[#f4f7fc] rounded-[4px] py-10 px-6 text-center flex flex-col items-center justify-center">
                   <Image src="/images/reference/23-1.png" alt="" width={38} height={38} />
                   <h4 className="mt-5 text-[16.5px] font-bold text-[#141b24]">
-                    Transparency and Integrity
+                    Professional Guidance
                   </h4>
                 </div>
 
                 <div className="sm:col-span-2 sm:w-[calc(50%-12px)] sm:mx-auto bg-[#f4f7fc] rounded-[4px] py-10 px-6 text-center flex flex-col items-center justify-center">
                   <Image src="/images/reference/24-1.png" alt="" width={38} height={38} />
                   <h4 className="mt-5 text-[16.5px] font-bold text-[#141b24] leading-snug">
-                    Comprehensive Financing Services
+                    Flexible Financing Options
                   </h4>
                 </div>
               </div>

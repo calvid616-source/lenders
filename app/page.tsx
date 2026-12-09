@@ -3,6 +3,8 @@ import { HeroCarousel } from "@/components/HeroCarousel";
 import { AboutSection } from "@/components/AboutSection";
 import { ServicesSection } from "@/components/ServicesSection";
 import { StatsBanner } from "@/components/StatsBanner";
+import { PartnersSection } from "@/components/PartnersSection";
+import { ClientsWordsSection } from "@/components/ClientsWordsSection";
 import { WhyChooseSection } from "@/components/WhyChooseSection";
 import { WorkProcessSection } from "@/components/WorkProcessSection";
 import { FaqSection } from "@/components/FaqSection";
@@ -22,9 +24,11 @@ export default function Home() {
         <AboutSection />
         <ServicesSection />
         <StatsBanner />
+        <PartnersSection />
         <WhyChooseSection />
         <WorkProcessSection />
         <FaqSection />
+        <ClientsWordsSection />
         <ReviewsSection />
         <BlogSection />
         <CtaBanner />

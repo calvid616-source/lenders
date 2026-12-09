@@ -81,51 +81,35 @@ export function AboutSection() {
                 <rect x="8" y="5" width="11" height="10" rx="2" opacity="0.75" />
               </svg>
               <span>
-                Lenders Global Consulting Services Inc - PREMIER BANKING CONSULTANTS IN UAE
+                FINANCIAL CONSULTING AND BROKERAGE SERVICES
               </span>
             </div>
 
             {/* Section Heading */}
             <h2 className="mt-3 text-[28px] sm:text-[34px] lg:text-[40px] font-bold text-[#141b24] leading-[1.18] tracking-[-0.015em]">
-              Expert Banking Consultants
-              <br />
-              For Your Business Needs
+              About Us
             </h2>
 
             {/* Body Paragraphs */}
             <div className="mt-6 space-y-4 text-[14.5px] sm:text-[15px] leading-[1.75] text-[#5b6573]">
               <p>
-                At Lenders Global Consulting Services Inc, we are a premier consultancy firm
-                with extensive expertise in banking and financial services,
-                covering Corporate Banking, SME Banking, Business Banking, and
-                Institutional Banking. We facilitate seamless access to a wide
-                range of banking services and products from leading local and
-                international banks, institutional lenders, mezzanine funds,
-                private equity, and investment firms. Our expansive network of
-                clients spans across Dubai, Abu Dhabi, Sharjah, and other
-                emirates in the UAE.
+                We are a financial consulting and brokerage company dedicated to helping businesses and individuals connect with reputable loan providers, financial institutions, and potential investors.
               </p>
 
               <p>
-                Our mission is to provide outstanding banking solutions that are
-                suited to your unique company requirements. Our experienced
-                banking consultants offer superb guidance and arranging services
-                to assist your company in obtaining the greatest banking deals
-                possible, regardless of whether you are located in Dubai or
-                another UAE emirate.
+                Our goal is to facilitate access to flexible financing solutions with competitive interest rates, favorable repayment terms, and extended payment plans tailored to our clients&apos; financial needs.
               </p>
 
               <p>
-                Get our professional financial consulting services to realize
-                your company&apos;s full potential. Contact with{" "}
-                <Link
-                  href="/contact"
-                  className="text-[#21b2bb] hover:text-[#1998a0] font-medium hover:underline transition-colors"
-                >
-                  Lenders Global Consulting Services Inc
-                </Link>{" "}
-                right now to go over your needs and find out how we can support
-                you in reaching your financial goals.
+                Whether you are an individual seeking financial assistance or a company looking to secure funding for growth and expansion, we are committed to guiding you through the financing process and connecting you with suitable lending and investment opportunities.
+              </p>
+
+              <p>
+                We believe in building lasting relationships through professionalism, transparency, trust, and personalized financial support.
+              </p>
+
+              <p>
+                Our mission is to make access to financing easier, more flexible, and more accessible for individuals and businesses.
               </p>
             </div>
 
