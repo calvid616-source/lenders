@@ -43,9 +43,18 @@ export const HERO_SLIDES: HeroSlide[] = [
     primaryCta: { label: "ABOUT US", href: "/business-account-opening" },
     secondaryCta: { label: "READ MORE", href: "#services" },
   },
+  {
+    id: 4,
+    image: "/images/reference/Untitled-1-2.webp",
+    alt: "Financial advisors helping borrowers secure funding",
+    badge: "Borrowing Solutions",
+    title: "Experts in helping borrowers secure funds from lenders at lower interest rates",
+    primaryCta: { label: "ABOUT US", href: "/business-account-opening" },
+    secondaryCta: { label: "READ MORE", href: "#services" },
+  },
 ];
 
-const AUTOPLAY_INTERVAL_MS = 5500;
+const AUTOPLAY_INTERVAL_MS = 5000;
 
 function ArrowRightIcon({ className = "w-3.5 h-3.5" }: { className?: string }) {
   return (

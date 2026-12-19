@@ -5,8 +5,8 @@ import Image from "next/image";
 
 const PARTNERS = [
   {
-    title: "Government Agencies",
-    image: "/images/reference/Untitled-design-49.webp",
+    title: "BSC Management LLC",
+    image: "/images/reference/2222.webp",
     position: "object-center",
   },
   {
