@@ -9,16 +9,55 @@ export function ContactForm() {
   const [phone, setPhone] = useState("");
   const [message, setMessage] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!firstName.trim() || !email.trim() || !message.trim()) return;
-    setSubmitted(true);
-    setFirstName("");
-    setLastName("");
-    setEmail("");
-    setPhone("");
-    setMessage("");
+    if (!firstName.trim() || !email.trim() || !message.trim() || isSubmitting) {
+      return;
+    }
+
+    setIsSubmitting(true);
+    setError(null);
+    setSubmitted(false);
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          firstName: firstName.trim(),
+          lastName: lastName.trim(),
+          email: email.trim(),
+          phone: phone.trim(),
+          message: message.trim(),
+        }),
+      });
+
+      const data = await response.json().catch(() => null);
+      if (!response.ok || (data && (data.success === false || data.success === "false"))) {
+        throw new Error(data?.message || "Failed to send message.");
+      }
+
+      setSubmitted(true);
+      setFirstName("");
+      setLastName("");
+      setEmail("");
+      setPhone("");
+      setMessage("");
+    } catch (err) {
+      setError(
+        err instanceof Error && err.message
+          ? err.message
+          : "Unable to send your message right now. Please try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -34,6 +73,12 @@ export function ContactForm() {
         <div className="mt-5 rounded-[4px] bg-[#21b2bb]/15 border border-[#21b2bb]/40 px-4 py-3 text-[13.5px] text-[#116970] font-medium">
           Thank you for reaching out! One of our banking consultants will
           contact you shortly.
+        </div>
+      )}
+
+      {error && (
+        <div className="mt-5 rounded-[4px] bg-red-50 border border-red-200 px-4 py-3 text-[13.5px] text-red-700 font-medium">
+          {error}
         </div>
       )}
 
@@ -145,9 +190,10 @@ export function ContactForm() {
         <div className="pt-2">
           <button
             type="submit"
-            className="inline-flex items-center gap-2.5 bg-[#21b2bb] hover:bg-[#1998a0] text-white text-[12px] font-semibold uppercase tracking-[0.06em] px-7 py-4 rounded-[4px] transition-colors shadow-sm cursor-pointer"
+            disabled={isSubmitting}
+            className="inline-flex items-center gap-2.5 bg-[#21b2bb] hover:bg-[#1998a0] disabled:opacity-60 disabled:cursor-not-allowed text-white text-[12px] font-semibold uppercase tracking-[0.06em] px-7 py-4 rounded-[4px] transition-colors shadow-sm cursor-pointer"
           >
-            <span>SEND A MESSAGE</span>
+            <span>{isSubmitting ? "SENDING..." : "SEND A MESSAGE"}</span>
             <svg
               viewBox="0 0 20 14"
               className="w-3.5 h-3.5"
